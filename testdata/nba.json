@@ -1,0 +1,269 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401910117",
+   "uid": "s:40~l:46~e:401910117",
+   "date": "2026-12-17T00:00Z",
+   "name": "Washington Wizards at Boston Celtics",
+   "shortName": "WSH @ BOS",
+   "season": {
+    "year": 2027,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "competitions": [
+    {
+     "id": "401910117",
+     "date": "2026-12-17T00:00Z",
+     "timeValid": true,
+     "neutralSite": false,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ESPN"
+       ]
+      },
+      {
+       "market": "away",
+       "names": [
+        "MNMT"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 4
+      }
+     },
+     "venue": {
+      "id": "1824",
+      "fullName": "TD Garden",
+      "address": {
+       "city": "Boston",
+       "state": "MA"
+      }
+     },
+     "competitors": [
+      {
+       "id": "2",
+       "homeAway": "home",
+       "winner": true,
+       "score": "119",
+       "linescores": [
+        {
+         "value": 35.0,
+         "displayValue": "35",
+         "period": 1
+        },
+        {
+         "value": 33.0,
+         "displayValue": "33",
+         "period": 2
+        },
+        {
+         "value": 23.0,
+         "displayValue": "23",
+         "period": 3
+        },
+        {
+         "value": 28.0,
+         "displayValue": "28",
+         "period": 4
+        }
+       ],
+       "team": {
+        "id": "2",
+        "abbreviation": "BOS",
+        "displayName": "Boston Celtics",
+        "shortDisplayName": "Celtics",
+        "name": "Celtics"
+       }
+      },
+      {
+       "id": "27",
+       "homeAway": "away",
+       "winner": false,
+       "score": "114",
+       "linescores": [
+        {
+         "value": 32.0,
+         "displayValue": "32",
+         "period": 1
+        },
+        {
+         "value": 30.0,
+         "displayValue": "30",
+         "period": 2
+        },
+        {
+         "value": 28.0,
+         "displayValue": "28",
+         "period": 3
+        },
+        {
+         "value": 24.0,
+         "displayValue": "24",
+         "period": 4
+        }
+       ],
+       "team": {
+        "id": "27",
+        "abbreviation": "WSH",
+        "displayName": "Washington Wizards",
+        "shortDisplayName": "Wizards",
+        "name": "Wizards"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 720.0,
+    "displayClock": "12:00",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   }
+  },
+  {
+   "id": "401910118",
+   "uid": "s:40~l:46~e:401910118",
+   "date": "2026-12-17T00:00Z",
+   "name": "LA Clippers at Charlotte Hornets",
+   "shortName": "LAC @ CHA",
+   "season": {
+    "year": 2027,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "competitions": [
+    {
+     "id": "401910118",
+     "date": "2026-12-17T00:00Z",
+     "timeValid": true,
+     "neutralSite": false,
+     "broadcasts": [
+      {
+       "market": "away",
+       "names": [
+        "ClipperVision"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 4
+      }
+     },
+     "venue": {
+      "id": "1893",
+      "fullName": "Spectrum Center",
+      "address": {
+       "city": "Charlotte",
+       "state": "NC"
+      }
+     },
+     "competitors": [
+      {
+       "id": "30",
+       "homeAway": "home",
+       "winner": true,
+       "score": "109",
+       "linescores": [
+        {
+         "value": 35.0,
+         "displayValue": "35",
+         "period": 1
+        },
+        {
+         "value": 13.0,
+         "displayValue": "13",
+         "period": 2
+        },
+        {
+         "value": 32.0,
+         "displayValue": "32",
+         "period": 3
+        },
+        {
+         "value": 29.0,
+         "displayValue": "29",
+         "period": 4
+        }
+       ],
+       "team": {
+        "id": "30",
+        "abbreviation": "CHA",
+        "displayName": "Charlotte Hornets",
+        "shortDisplayName": "Hornets",
+        "name": "Hornets"
+       }
+      },
+      {
+       "id": "12",
+       "homeAway": "away",
+       "winner": false,
+       "score": "86",
+       "linescores": [
+        {
+         "value": 27.0,
+         "displayValue": "27",
+         "period": 1
+        },
+        {
+         "value": 20.0,
+         "displayValue": "20",
+         "period": 2
+        },
+        {
+         "value": 16.0,
+         "displayValue": "16",
+         "period": 3
+        },
+        {
+         "value": 23.0,
+         "displayValue": "23",
+         "period": 4
+        }
+       ],
+       "team": {
+        "id": "12",
+        "abbreviation": "LAC",
+        "displayName": "LA Clippers",
+        "shortDisplayName": "Clippers",
+        "name": "Clippers"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 720.0,
+    "displayClock": "12:00",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   }
+  }
+ ]
+}

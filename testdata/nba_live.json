@@ -1,0 +1,126 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401910117",
+   "uid": "s:40~l:46~e:401910117",
+   "date": "2026-12-17T00:00Z",
+   "name": "Washington Wizards at Boston Celtics",
+   "shortName": "WSH @ BOS",
+   "season": {
+    "year": 2027,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "competitions": [
+    {
+     "id": "401910117",
+     "date": "2026-12-17T00:00Z",
+     "timeValid": true,
+     "neutralSite": false,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ESPN"
+       ]
+      },
+      {
+       "market": "away",
+       "names": [
+        "MNMT"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 4
+      }
+     },
+     "venue": {
+      "id": "1824",
+      "fullName": "TD Garden",
+      "address": {
+       "city": "Boston",
+       "state": "MA"
+      }
+     },
+     "competitors": [
+      {
+       "id": "2",
+       "homeAway": "home",
+       "winner": true,
+       "score": "84",
+       "linescores": [
+        {
+         "value": 31.0,
+         "period": 1
+        },
+        {
+         "value": 20.0,
+         "period": 2
+        },
+        {
+         "value": 33.0,
+         "period": 3
+        }
+       ],
+       "team": {
+        "id": "2",
+        "abbreviation": "BOS",
+        "displayName": "Boston Celtics",
+        "shortDisplayName": "Celtics",
+        "name": "Celtics"
+       }
+      },
+      {
+       "id": "27",
+       "homeAway": "away",
+       "winner": false,
+       "score": "83",
+       "linescores": [
+        {
+         "value": 30.0,
+         "period": 1
+        },
+        {
+         "value": 28.0,
+         "period": 2
+        },
+        {
+         "value": 25.0,
+         "period": 3
+        }
+       ],
+       "team": {
+        "id": "27",
+        "abbreviation": "WSH",
+        "displayName": "Washington Wizards",
+        "shortDisplayName": "Wizards",
+        "name": "Wizards"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 720.0,
+    "displayClock": "0.0",
+    "period": 3,
+    "type": {
+     "id": "2",
+     "name": "STATUS_END_PERIOD",
+     "state": "in",
+     "completed": false,
+     "description": "In Progress",
+     "detail": "End of 3rd",
+     "shortDetail": "End of 3rd"
+    }
+   }
+  }
+ ]
+}

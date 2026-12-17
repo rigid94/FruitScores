@@ -1,0 +1,219 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401874421",
+   "uid": "s:20~l:23~e:401874421",
+   "date": "2026-12-12T17:00Z",
+   "name": "Prairie View A&M Panthers at South Carolina State Bulldogs",
+   "shortName": "PV VS SCST",
+   "season": {
+    "year": 2026,
+    "type": 3,
+    "slug": "post-season"
+   },
+   "competitions": [
+    {
+     "id": "401874421",
+     "date": "2026-12-12T17:00Z",
+     "timeValid": true,
+     "neutralSite": true,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ABC"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 4
+      }
+     },
+     "venue": {
+      "id": "5348",
+      "fullName": "Mercedes-Benz Stadium",
+      "address": {
+       "city": "Atlanta",
+       "state": "GA",
+       "country": "USA"
+      }
+     },
+     "competitors": [
+      {
+       "id": "2569",
+       "homeAway": "home",
+       "winner": false,
+       "score": "34",
+       "linescores": [
+        {
+         "value": 10.0,
+         "displayValue": "10",
+         "period": 1
+        },
+        {
+         "value": 10.0,
+         "displayValue": "10",
+         "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
+        },
+        {
+         "value": 14.0,
+         "displayValue": "14",
+         "period": 4
+        }
+       ],
+       "team": {
+        "id": "2569",
+        "abbreviation": "SCST",
+        "displayName": "South Carolina State Bulldogs",
+        "shortDisplayName": "SC State",
+        "name": "Bulldogs"
+       }
+      },
+      {
+       "id": "2504",
+       "homeAway": "away",
+       "winner": true,
+       "score": "51",
+       "linescores": [
+        {
+         "value": 14.0,
+         "displayValue": "14",
+         "period": 1
+        },
+        {
+         "value": 17.0,
+         "displayValue": "17",
+         "period": 2
+        },
+        {
+         "value": 7.0,
+         "displayValue": "7",
+         "period": 3
+        },
+        {
+         "value": 13.0,
+         "displayValue": "13",
+         "period": 4
+        }
+       ],
+       "team": {
+        "id": "2504",
+        "abbreviation": "PV",
+        "displayName": "Prairie View A&M Panthers",
+        "shortDisplayName": "Prairie View",
+        "name": "Panthers"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 0.0,
+    "displayClock": "0:00",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   }
+  },
+  {
+   "id": "401874405",
+   "uid": "s:20~l:23~e:401874405",
+   "date": "2026-12-18T16:00Z",
+   "name": "UConn Huskies at Florida Atlantic Owls",
+   "shortName": "CONN @ FAU",
+   "season": {
+    "year": 2026,
+    "type": 3,
+    "slug": "post-season"
+   },
+   "competitions": [
+    {
+     "id": "401874405",
+     "date": "2026-12-18T16:00Z",
+     "timeValid": true,
+     "neutralSite": false,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "ESPN"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 4
+      }
+     },
+     "venue": {
+      "id": "3715",
+      "fullName": "Flagler Credit Union Stadium",
+      "address": {
+       "city": "Boca Raton",
+       "state": "FL",
+       "country": "USA"
+      }
+     },
+     "competitors": [
+      {
+       "id": "2226",
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "id": "2226",
+        "abbreviation": "FAU",
+        "displayName": "Florida Atlantic Owls",
+        "shortDisplayName": "FAU",
+        "name": "Owls"
+       }
+      },
+      {
+       "id": "41",
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "id": "41",
+        "abbreviation": "CONN",
+        "displayName": "UConn Huskies",
+        "shortDisplayName": "UConn",
+        "name": "Huskies"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 0.0,
+    "displayClock": "0:00",
+    "period": 0,
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Fri, December 18th at 11:00 AM EST",
+     "shortDetail": "12/18 - 11:00 AM EST"
+    }
+   }
+  }
+ ]
+}

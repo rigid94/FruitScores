@@ -1,0 +1,753 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401932163",
+   "uid": "s:600~l:3920~e:401932163",
+   "date": "2026-12-16T19:30Z",
+   "name": "Sunderland at Crystal Palace",
+   "shortName": "SUN @ CRY",
+   "season": {
+    "year": 2026,
+    "type": 14280,
+    "slug": "quarterfinals"
+   },
+   "competitions": [
+    {
+     "id": "401932163",
+     "date": "2026-12-16T19:30Z",
+     "timeValid": true,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 2
+      }
+     },
+     "venue": {
+      "id": "135",
+      "fullName": "Selhurst Park",
+      "address": {
+       "city": "London",
+       "country": "England"
+      }
+     },
+     "competitors": [
+      {
+       "id": "384",
+       "homeAway": "home",
+       "winner": true,
+       "score": "1",
+       "team": {
+        "id": "384",
+        "abbreviation": "CRY",
+        "displayName": "Crystal Palace",
+        "shortDisplayName": "C Palace",
+        "name": "Crystal Palace"
+       }
+      },
+      {
+       "id": "366",
+       "homeAway": "away",
+       "winner": false,
+       "score": "0",
+       "team": {
+        "id": "366",
+        "abbreviation": "SUN",
+        "displayName": "Sunderland",
+        "shortDisplayName": "Sunderland",
+        "name": "Sunderland"
+       }
+      }
+     ],
+     "details": [
+      {
+       "type": {
+        "id": "70",
+        "text": "Goal"
+       },
+       "clock": {
+        "value": 2485.0,
+        "displayValue": "42'"
+       },
+       "scoringPlay": true,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "282230",
+         "displayName": "Quinten Timber"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 2673.0,
+        "displayValue": "45'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "288924",
+         "displayName": "Evann Guessand"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 4143.0,
+        "displayValue": "70'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "282230",
+         "displayName": "Quinten Timber"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 4748.0,
+        "displayValue": "80'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "197399",
+         "displayName": "Jefferson Lerma"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 5315.0,
+        "displayValue": "89'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "366"
+       },
+       "athletesInvolved": [
+        {
+         "id": "324991",
+         "displayName": "Habib Diarra"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 5400.0,
+        "displayValue": "90'+3'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "168421",
+         "displayName": "Will Hughes"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 5400.0,
+    "displayClock": "90'+4'",
+    "period": 2,
+    "type": {
+     "id": "28",
+     "name": "STATUS_FULL_TIME",
+     "state": "post",
+     "completed": true,
+     "description": "Full Time",
+     "detail": "FT",
+     "shortDetail": "FT"
+    }
+   }
+  },
+  {
+   "id": "401912251",
+   "uid": "s:600~l:3956~e:401912251",
+   "date": "2026-12-16T20:00Z",
+   "name": "Fiorentina at Napoli",
+   "shortName": "FIO @ NAP",
+   "season": {
+    "year": 2026,
+    "type": 14343,
+    "slug": "round-of-16"
+   },
+   "competitions": [
+    {
+     "id": "401912251",
+     "date": "2026-12-16T20:00Z",
+     "timeValid": true,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 2
+      }
+     },
+     "venue": {
+      "id": "10717",
+      "fullName": "Stadio Diego Armando Maradona",
+      "address": {
+       "city": "Napoli",
+       "country": "Italy"
+      }
+     },
+     "competitors": [
+      {
+       "id": "114",
+       "homeAway": "home",
+       "winner": false,
+       "score": "1",
+       "shootoutScore": 4,
+       "team": {
+        "id": "114",
+        "abbreviation": "NAP",
+        "displayName": "Napoli",
+        "shortDisplayName": "Napoli",
+        "name": "Napoli"
+       }
+      },
+      {
+       "id": "109",
+       "homeAway": "away",
+       "winner": true,
+       "score": "1",
+       "shootoutScore": 5,
+       "team": {
+        "id": "109",
+        "abbreviation": "FIO",
+        "displayName": "Fiorentina",
+        "shortDisplayName": "Fiorentina",
+        "name": "Fiorentina"
+       }
+      }
+     ],
+     "details": [
+      {
+       "type": {
+        "id": "70",
+        "text": "Goal"
+       },
+       "clock": {
+        "value": 1425.0,
+        "displayValue": "24'"
+       },
+       "scoringPlay": true,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "367743",
+         "displayName": "Alieu Njie"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 2267.0,
+        "displayValue": "38'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "289511",
+         "displayName": "Beto"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 2295.0,
+        "displayValue": "39'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": []
+      },
+      {
+       "type": {
+        "id": "70",
+        "text": "Goal"
+       },
+       "clock": {
+        "value": 4278.0,
+        "displayValue": "72'"
+       },
+       "scoringPlay": true,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "114"
+       },
+       "athletesInvolved": [
+        {
+         "id": "346622",
+         "displayName": "Costantino Favasuli"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "93",
+        "text": "Red Card"
+       },
+       "clock": {
+        "value": 5400.0,
+        "displayValue": "90'+6'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": true,
+       "team": {
+        "id": "114"
+       },
+       "athletesInvolved": [
+        {
+         "id": "255850",
+         "displayName": "Scott McTominay"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "93",
+        "text": "Red Card"
+       },
+       "clock": {
+        "value": 5400.0,
+        "displayValue": "90'+6'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": true,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "364156",
+         "displayName": "Viery"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5472.0,
+        "displayValue": "92'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "262591",
+         "displayName": "Pedro Gonçalves"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5520.0,
+        "displayValue": "92'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "114"
+       },
+       "athletesInvolved": [
+        {
+         "id": "219531",
+         "displayName": "Vanja Milinkovic-Savic"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5574.0,
+        "displayValue": "93'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "386989",
+         "displayName": "Christ Inao Oulaï"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5615.0,
+        "displayValue": "94'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "114"
+       },
+       "athletesInvolved": [
+        {
+         "id": "274217",
+         "displayName": "Billy Gilmour"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5660.0,
+        "displayValue": "95'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "360061",
+         "displayName": "Cher Ndour"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5719.0,
+        "displayValue": "96'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "114"
+       },
+       "athletesInvolved": [
+        {
+         "id": "155904",
+         "displayName": "Giovanni Di Lorenzo"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5761.0,
+        "displayValue": "97'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "312757",
+         "displayName": "Mateo Pellegrino"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5808.0,
+        "displayValue": "97'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "114"
+       },
+       "athletesInvolved": [
+        {
+         "id": "309273",
+         "displayName": "Rasmus Højlund"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "104",
+        "text": "Penalty - Scored"
+       },
+       "clock": {
+        "value": 5974.0,
+        "displayValue": "100'"
+       },
+       "scoringPlay": true,
+       "shootout": true,
+       "ownGoal": false,
+       "penaltyKick": true,
+       "redCard": false,
+       "team": {
+        "id": "109"
+       },
+       "athletesInvolved": [
+        {
+         "id": "276237",
+         "displayName": "Marco Brescianini"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 5940.0,
+    "displayClock": "99'",
+    "period": 5,
+    "type": {
+     "id": "47",
+     "name": "STATUS_FINAL_PEN",
+     "state": "post",
+     "completed": true,
+     "description": "Final Score - After Penalties",
+     "detail": "FT-Pens",
+     "shortDetail": "FT-Pens"
+    }
+   }
+  },
+  {
+   "id": "401915250",
+   "uid": "s:600~l:4005~e:401915250",
+   "date": "2026-12-17T02:00Z",
+   "name": "Sporting San José at Alajuelense",
+   "shortName": "SSJ @ ALA",
+   "season": {
+    "year": 2026,
+    "type": 14259,
+    "slug": "apertura---grand-final"
+   },
+   "competitions": [
+    {
+     "id": "401915250",
+     "date": "2026-12-17T02:00Z",
+     "timeValid": true,
+     "broadcasts": [],
+     "format": {
+      "regulation": {
+       "periods": 2
+      }
+     },
+     "venue": {
+      "id": "10417",
+      "fullName": "Alejandro Morera Soto",
+      "address": {
+       "city": "Alajuela",
+       "country": "Costa Rica"
+      }
+     },
+     "competitors": [
+      {
+       "id": "2057",
+       "homeAway": "home",
+       "winner": false,
+       "score": "0",
+       "team": {
+        "id": "2057",
+        "abbreviation": "ALA",
+        "displayName": "Alajuelense",
+        "shortDisplayName": "Alajuelense",
+        "name": "Alajuelense"
+       }
+      },
+      {
+       "id": "20705",
+       "homeAway": "away",
+       "winner": false,
+       "score": "0",
+       "team": {
+        "id": "20705",
+        "abbreviation": "SSJ",
+        "displayName": "Sporting San José",
+        "shortDisplayName": "Spr. San José",
+        "name": "Sporting San José"
+       }
+      }
+     ],
+     "details": []
+    }
+   ],
+   "status": {
+    "clock": 0.0,
+    "displayClock": "0'",
+    "type": {
+     "id": "6",
+     "name": "STATUS_POSTPONED",
+     "state": "post",
+     "completed": false,
+     "description": "Postponed",
+     "detail": "Postponed",
+     "shortDetail": "Postponed"
+    }
+   }
+  }
+ ]
+}

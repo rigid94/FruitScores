@@ -1,0 +1,249 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401932163",
+   "uid": "s:600~l:3920~e:401932163",
+   "date": "2026-12-16T19:30Z",
+   "name": "Sunderland at Crystal Palace",
+   "shortName": "SUN @ CRY",
+   "season": {
+    "year": 2026,
+    "type": 14280,
+    "slug": "quarterfinals"
+   },
+   "competitions": [
+    {
+     "id": "401932163",
+     "date": "2026-12-16T19:30Z",
+     "timeValid": true,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "Paramount+"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 2
+      }
+     },
+     "venue": {
+      "id": "135",
+      "fullName": "Selhurst Park",
+      "address": {
+       "city": "London",
+       "country": "England"
+      }
+     },
+     "competitors": [
+      {
+       "id": "384",
+       "homeAway": "home",
+       "winner": true,
+       "score": "1",
+       "team": {
+        "id": "384",
+        "abbreviation": "CRY",
+        "displayName": "Crystal Palace",
+        "shortDisplayName": "C Palace",
+        "name": "Crystal Palace"
+       },
+       "linescores": [
+        {
+         "value": 1.0,
+         "period": 1
+        }
+       ]
+      },
+      {
+       "id": "366",
+       "homeAway": "away",
+       "winner": false,
+       "score": "0",
+       "team": {
+        "id": "366",
+        "abbreviation": "SUN",
+        "displayName": "Sunderland",
+        "shortDisplayName": "Sunderland",
+        "name": "Sunderland"
+       },
+       "linescores": [
+        {
+         "value": 0.0,
+         "period": 1
+        }
+       ]
+      }
+     ],
+     "details": [
+      {
+       "type": {
+        "id": "70",
+        "text": "Goal"
+       },
+       "clock": {
+        "value": 2485.0,
+        "displayValue": "42'"
+       },
+       "scoringPlay": true,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "282230",
+         "displayName": "Quinten Timber"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 2673.0,
+        "displayValue": "45'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "288924",
+         "displayName": "Evann Guessand"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 4143.0,
+        "displayValue": "70'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "282230",
+         "displayName": "Quinten Timber"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 4748.0,
+        "displayValue": "80'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "197399",
+         "displayName": "Jefferson Lerma"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 5315.0,
+        "displayValue": "89'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "366"
+       },
+       "athletesInvolved": [
+        {
+         "id": "324991",
+         "displayName": "Habib Diarra"
+        }
+       ]
+      },
+      {
+       "type": {
+        "id": "94",
+        "text": "Yellow Card"
+       },
+       "clock": {
+        "value": 5400.0,
+        "displayValue": "90'+3'"
+       },
+       "scoringPlay": false,
+       "shootout": false,
+       "ownGoal": false,
+       "penaltyKick": false,
+       "redCard": false,
+       "team": {
+        "id": "384"
+       },
+       "athletesInvolved": [
+        {
+         "id": "168421",
+         "displayName": "Will Hughes"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 5400.0,
+    "displayClock": "71'",
+    "period": 2,
+    "type": {
+     "id": "2",
+     "name": "STATUS_SECOND_HALF",
+     "state": "in",
+     "completed": false,
+     "description": "In Progress",
+     "detail": "71'",
+     "shortDetail": "71'"
+    }
+   }
+  }
+ ]
+}

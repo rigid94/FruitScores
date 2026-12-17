@@ -1,0 +1,83 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401942633",
+   "uid": "s:40~l:59~e:401942633",
+   "date": "2027-05-07T23:30Z",
+   "name": "Washington Mystics at Toronto Tempo",
+   "shortName": "WSH @ TOR",
+   "season": {
+    "year": 2027,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "competitions": [
+    {
+     "id": "401942633",
+     "date": "2027-05-07T23:30Z",
+     "timeValid": true,
+     "neutralSite": false,
+     "broadcasts": [],
+     "format": {
+      "regulation": {
+       "periods": 4
+      }
+     },
+     "venue": {
+      "id": "7546",
+      "fullName": "Coca-Cola Coliseum",
+      "address": {
+       "city": "Toronto",
+       "state": "ON"
+      }
+     },
+     "competitors": [
+      {
+       "id": "131935",
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "id": "131935",
+        "abbreviation": "TOR",
+        "displayName": "Toronto Tempo",
+        "shortDisplayName": "Tempo",
+        "name": "Tempo"
+       }
+      },
+      {
+       "id": "16",
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "id": "16",
+        "abbreviation": "WSH",
+        "displayName": "Washington Mystics",
+        "shortDisplayName": "Mystics",
+        "name": "Mystics"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 0.0,
+    "displayClock": "0.0",
+    "period": 0,
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Fri, May 7th at 7:30 PM EDT",
+     "shortDetail": "5/7 - 7:30 PM EDT"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "leagues": [
+  {
+   "id": "0"
+  }
+ ],
+ "events": [
+  {
+   "id": "401817017",
+   "uid": "s:1~l:10~e:401817017",
+   "date": "2026-09-20T17:10Z",
+   "name": "Philadelphia Phillies at New York Mets",
+   "shortName": "PHI @ NYM",
+   "season": {
+    "year": 2026,
+    "type": 2,
+    "slug": "regular-season"
+   },
+   "competitions": [
+    {
+     "id": "401817017",
+     "date": "2026-09-20T17:10Z",
+     "timeValid": true,
+     "neutralSite": false,
+     "broadcasts": [
+      {
+       "market": "national",
+       "names": [
+        "MLB.TV"
+       ]
+      },
+      {
+       "market": "away",
+       "names": [
+        "NBC Sports Phil"
+       ]
+      },
+      {
+       "market": "home",
+       "names": [
+        "WPIX"
+       ]
+      }
+     ],
+     "format": {
+      "regulation": {
+       "periods": 9
+      }
+     },
+     "venue": {
+      "id": "209",
+      "fullName": "Citi Field",
+      "address": {
+       "city": "Queens",
+       "state": "New York"
+      }
+     },
+     "competitors": [
+      {
+       "id": "21",
+       "homeAway": "home",
+       "winner": false,
+       "score": "2",
+       "linescores": [
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 1
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 2
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 3
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 4
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 5
+        },
+        {
+         "value": 1.0,
+         "displayValue": "1",
+         "period": 6
+        },
+        {
+         "value": 1.0,
+         "displayValue": "1",
+         "period": 7
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 8
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 9
+        }
+       ],
+       "team": {
+        "id": "21",
+        "abbreviation": "NYM",
+        "displayName": "New York Mets",
+        "shortDisplayName": "Mets",
+        "name": "Mets"
+       }
+      },
+      {
+       "id": "22",
+       "homeAway": "away",
+       "winner": true,
+       "score": "7",
+       "linescores": [
+        {
+         "value": 2.0,
+         "displayValue": "2",
+         "period": 1
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 2
+        },
+        {
+         "value": 2.0,
+         "displayValue": "2",
+         "period": 3
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 4
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 5
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 6
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 7
+        },
+        {
+         "value": 3.0,
+         "displayValue": "3",
+         "period": 8
+        },
+        {
+         "value": 0.0,
+         "displayValue": "0",
+         "period": 9
+        }
+       ],
+       "team": {
+        "id": "22",
+        "abbreviation": "PHI",
+        "displayName": "Philadelphia Phillies",
+        "shortDisplayName": "Phillies",
+        "name": "Phillies"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 0.0,
+    "displayClock": "0:00",
+    "period": 9,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   }
+  },
+  {
+   "id": "401917876",
+   "uid": "s:1~l:10~e:401917876",
+   "date": "2027-02-19T05:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "shortName": "CLE @ CIN",
+   "season": {
+    "year": 2027,
+    "type": 1,
+    "slug": "preseason"
+   },
+   "competitions": [
+    {
+     "id": "401917876",
+     "date": "2027-02-19T05:00Z",
+     "timeValid": false,
+     "neutralSite": false,
+     "broadcasts": [],
+     "format": {
+      "regulation": {
+       "periods": 9
+      }
+     },
+     "venue": {
+      "id": "206",
+      "fullName": "Goodyear Ballpark",
+      "address": {
+       "city": "Goodyear",
+       "state": "Arizona"
+      }
+     },
+     "competitors": [
+      {
+       "id": "17",
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "id": "17",
+        "abbreviation": "CIN",
+        "displayName": "Cincinnati Reds",
+        "shortDisplayName": "Reds",
+        "name": "Reds"
+       }
+      },
+      {
+       "id": "5",
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "id": "5",
+        "abbreviation": "CLE",
+        "displayName": "Cleveland Guardians",
+        "shortDisplayName": "Guardians",
+        "name": "Guardians"
+       }
+      }
+     ]
+    }
+   ],
+   "status": {
+    "clock": 0.0,
+    "displayClock": "0:00",
+    "period": 1,
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Scheduled",
+     "shortDetail": "TBD"
+    }
+   }
+  }
+ ]
+}
