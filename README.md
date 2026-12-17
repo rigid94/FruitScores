@@ -15,9 +15,8 @@ ELF loader (port 9021). Then open FruitScores on the phone, go to **Teams** and 
 
 ## Where the scores come from
 
-ESPN's website feed (`site.api.espn.com`). **It is not an official source for apps.** It is undocumented, Disney's terms of
-use bar automated access, and it can change or stop at any time. FruitScores isn't made by or connected with ESPN, Disney,
-or any league or team; its icon is a parody. The app needs no account and no key. It sends only the league or game it asks about, never your list
+ESPN's website feed (`site.api.espn.com`). FruitScores isn't made by or connected with ESPN, Disney, or any league or team.
+The app needs no account and no key. It sends only the league or game it asks about, never your list
 of teams, and makes 12 requests a minute at most.
 
 ## What you get told
