@@ -16,7 +16,7 @@ from phonekit.look import pt
 from phonekit.ui import *
 
 TABS = [('Scores', 'home'), ('Teams', 'apps'), ('Settings', 'sliders')]
-app = App(name='FruitScores', slug='fruitscores', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.4', author='rigid94',
+app = App(name='FruitScores', slug='fruitscores', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.4.1', author='rigid94',
           description='Live scores, with a toast and a buzz when your team scores. Unofficial.',
           parents={3: 1, 4: 0}, **look.app_args(len(TABS)))
 
@@ -65,8 +65,8 @@ def settings():
         look.cell('ROW_Clock', 'Clock', value_binding=bind_text(TEXT(8)), ev='FS_CLOCK', adjust=True),
         look.cell('ROW_Zone', 'Time zone', value_binding=bind_text(TEXT(9)), ev='FS_ZONE', adjust=True, sep=False)])
     note = label('TXT_Note', "Alerts come while you play, with the phone put away too, for your teams and for any game you turn on in its own page. Basketball teams score too often for an alert each: "
-                 "they get the end of each period and late lead changes. Scores come from ESPN's website feed, which isn't an official "
-                 "source for apps and can stop working. FruitScores isn't made by or connected with ESPN or any league.",
+                 "they get the end of each period and late lead changes. Scores come from ESPN's website feed. "
+                 "FruitScores isn't made by or connected with ESPN or any league.",
                  'WIDGET_SUBHEADER_TEXT', LP(m=(X, pt(16), X, pt(16))), color=look.GRAY, size=pt(13), wrap=True)
     return stack('STACK_Settings', [look.section('TXT_AlertsTitle', 'Alerts'), alerts, look.section('TXT_ClockTitle', 'Game times'), clock, note], LP(), padding=0)
 
