@@ -12,7 +12,7 @@ EXTRA = {'ncaaf': '?groups=90&limit=400', 'ncaab': '?groups=50&limit=400'}
 
 def get(url):
     import gzip, json, urllib.request
-    q = urllib.request.Request(url, headers={'User-Agent': 'FruitScores/0.4.1 (FruitBasket phone app)', 'Accept-Encoding': 'gzip'})
+    q = urllib.request.Request(url, headers={'User-Agent': 'FruitScores/0.4.2 (FruitBasket phone app)', 'Accept-Encoding': 'gzip'})
     with urllib.request.urlopen(q, timeout=20) as r:
         b = r.read()
         if r.headers.get('Content-Encoding') == 'gzip': b = gzip.decompress(b)

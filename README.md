@@ -42,7 +42,7 @@ only after the code there was noted once on your console: put an empty file name
 
 ## Build
 
-In WSL or Linux with clang, the PS5 payload SDK, Python 3 with Pillow and NumPy, and FruitBasket v0.3.0 next to this folder:
+In WSL or Linux with clang, the PS5 payload SDK, Python 3 with Pillow and NumPy, and FruitBasket v0.3.3 next to this folder:
 
 ```
 sh wsl-build.sh test release check     # build/install-fruitscores.elf

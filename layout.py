@@ -16,7 +16,7 @@ from phonekit.look import pt
 from phonekit.ui import *
 
 TABS = [('Scores', 'home'), ('Teams', 'apps'), ('Settings', 'sliders')]
-app = App(name='FruitScores', slug='fruitscores', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.4.1', author='rigid94',
+app = App(name='FruitScores', slug='fruitscores', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.4.2', author='rigid94',
           description='Live scores, with a toast and a buzz when your team scores. Unofficial.',
           parents={3: 1, 4: 0}, **look.app_args(len(TABS)))
 
